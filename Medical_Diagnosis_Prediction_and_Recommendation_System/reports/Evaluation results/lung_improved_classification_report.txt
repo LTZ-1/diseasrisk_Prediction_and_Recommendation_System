@@ -1,0 +1,10 @@
+Lung Improved RandomForest Classification Report
+============================================================
+              precision    recall  f1-score   support
+
+          NO       0.92      0.92      0.92       593
+         YES       0.88      0.89      0.88       407
+
+    accuracy                           0.91      1000
+   macro avg       0.90      0.90      0.90      1000
+weighted avg       0.91      0.91      0.91      1000

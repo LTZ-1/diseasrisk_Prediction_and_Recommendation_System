@@ -1,0 +1,19 @@
+<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="800" height="200" fill="#F7FAFF" />
+  <!-- Left: stylized heart -->
+  <path d="M150 60 C 130 30, 85 35, 85 70 C 85 100, 120 125, 150 150 C 180 125, 215 100, 215 70 C 215 35, 170 30, 150 60 Z" fill="#FF4D6A" stroke="#CC3650" stroke-width="3" />
+  <!-- Coronary arteries -->
+  <path d="M150 70 L135 95" stroke="#FFE6EC" stroke-width="4" stroke-linecap="round" />
+  <path d="M150 80 L170 105" stroke="#FFE6EC" stroke-width="4" stroke-linecap="round" />
+  <!-- ECG strip -->
+  <rect x="260" y="45" width="480" height="40" fill="#0F4C75" rx="6" />
+  <polyline points="270,65 310,65 325,45 340,85 355,55 370,65 430,65 445,45 465,85 485,55 505,65 570,65 585,45 600,85 615,55 635,65 730,65" 
+            fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" />
+  <!-- Text -->
+  <text x="260" y="120" font-family="Segoe UI, Roboto, Arial" font-size="22" fill="#0F4C75" font-weight="600">
+    Heart Disease Risk Assessment
+  </text>
+  <text x="260" y="150" font-family="Segoe UI, Roboto, Arial" font-size="14" fill="#517A9B">
+    Uses ML to estimate probability of significant cardiac disease from clinical features.
+  </text>
+</svg>

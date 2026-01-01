@@ -1,0 +1,13 @@
+Kidney Baseline Logistic Regression Classification Report
+============================================================
+                precision    recall  f1-score   support
+
+     High_Risk       0.04      0.24      0.07       164
+      Low_Risk       0.11      0.18      0.14       411
+ Moderate_Risk       0.03      0.20      0.06       164
+    No_Disease       0.81      0.11      0.19      3287
+Severe_Disease       0.02      0.27      0.04        82
+
+      accuracy                           0.13      4108
+     macro avg       0.20      0.20      0.10      4108
+  weighted avg       0.66      0.13      0.17      4108

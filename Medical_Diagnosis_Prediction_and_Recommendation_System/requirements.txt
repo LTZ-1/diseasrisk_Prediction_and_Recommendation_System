@@ -1,0 +1,16 @@
+pandas==2.3.3
+numpy==2.4.0
+scikit-learn==1.8.0
+matplotlib==3.10.8
+seaborn==0.13.2
+imbalanced-learn==0.14.1
+joblib==1.5.3
+streamlit==1.52.2
+scipy==1.16.3
+
+# Optional / advanced features (install for full functionality)
+plotly
+shap
+lime
+xgboost
+torch

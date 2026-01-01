@@ -1,0 +1,24 @@
+<svg width="800" height="200" viewBox="0 0 800 200" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0" y="0" width="800" height="200" fill="#FFF9F0" />
+  <!-- Kidneys -->
+  <g transform="translate(130,40)">
+    <path d="M40 30 C 20 35, 15 60, 15 90 C 15 120, 30 145, 55 150 C 70 145, 75 130, 78 115 C 80 100, 78 80, 78 60 C 78 40, 65 30, 50 28" 
+          fill="#FFCC80" stroke="#F57C00" stroke-width="3" />
+    <path d="M110 30 C 130 35, 135 60, 135 90 C 135 120, 120 145, 95 150 C 80 145, 75 130, 72 115 C 70 100, 72 80, 72 60 C 72 40, 85 30, 100 28" 
+          fill="#FFCC80" stroke="#F57C00" stroke-width="3" />
+    <!-- Renal vessels -->
+    <line x1="75" y1="60" x2="75" y2="100" stroke="#D84315" stroke-width="3" />
+  </g>
+  <!-- Text -->
+  <text x="260" y="70" font-family="Segoe UI, Roboto, Arial" font-size="22" fill="#6A3D0F" font-weight="600">
+    Kidney Disease Risk Assessment
+  </text>
+  <text x="260" y="105" font-family="Segoe UI, Roboto, Arial" font-size="14" fill="#8C5A2C">
+    Uses lab values and comorbidities to estimate chronic kidney disease risk.
+  </text>
+  <!-- Feature chips -->
+  <rect x="260" y="130" width="120" height="24" fill="#FFE0B2" rx="12" />
+  <text x="270" y="147" font-family="Segoe UI, Roboto, Arial" font-size="12" fill="#6A3D0F">Creatinine / eGFR</text>
+  <rect x="395" y="130" width="150" height="24" fill="#FFE0B2" rx="12" />
+  <text x="405" y="147" font-family="Segoe UI, Roboto, Arial" font-size="12" fill="#6A3D0F">Blood pressure &amp; diabetes</text>
+</svg>

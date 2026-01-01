@@ -1,0 +1,13 @@
+Kidney Improved RandomForest Classification Report
+============================================================
+                precision    recall  f1-score   support
+
+     High_Risk       0.00      0.00      0.00       164
+      Low_Risk       0.00      0.00      0.00       411
+ Moderate_Risk       0.00      0.00      0.00       164
+    No_Disease       0.80      1.00      0.89      3287
+Severe_Disease       0.00      0.00      0.00        82
+
+      accuracy                           0.80      4108
+     macro avg       0.16      0.20      0.18      4108
+  weighted avg       0.64      0.80      0.71      4108

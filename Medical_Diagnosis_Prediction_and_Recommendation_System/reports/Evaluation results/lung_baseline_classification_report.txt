@@ -1,0 +1,10 @@
+Lung Baseline Logistic Regression Classification Report
+============================================================
+              precision    recall  f1-score   support
+
+          NO       0.93      0.85      0.89       593
+         YES       0.81      0.91      0.85       407
+
+    accuracy                           0.87      1000
+   macro avg       0.87      0.88      0.87      1000
+weighted avg       0.88      0.87      0.87      1000

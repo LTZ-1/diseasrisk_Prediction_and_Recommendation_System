@@ -1,0 +1,10 @@
+Heart Baseline Logistic Regression Classification Report
+============================================================
+              precision    recall  f1-score   support
+
+           0       0.86      0.80      0.83       100
+           1       0.82      0.88      0.85       105
+
+    accuracy                           0.84       205
+   macro avg       0.84      0.84      0.84       205
+weighted avg       0.84      0.84      0.84       205
